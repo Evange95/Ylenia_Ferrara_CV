@@ -1,6 +1,6 @@
 # Ylenia Ferrara -- CV & Portfolio
 
-Bilingual (EN/IT) portfolio website and LaTeX CV for Ylenia Ferrara, CSR Lead & Corporate Communication Specialist.
+Bilingual (EN/IT) portfolio website and LaTeX CV for Ylenia Ferrara, Marketing & CSR Lead.
 
 - **Website** -- Astro 6 on Cloudflare Pages
 - **CV** -- XeLaTeX, based on [Awesome CV](https://github.com/posquit0/Awesome-CV)
