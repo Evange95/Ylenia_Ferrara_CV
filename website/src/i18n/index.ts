@@ -1,3 +1,5 @@
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import uiData from '../content/ui.json';
 import aboutData from '../content/about.json';
 import experienceData from '../content/experience.json';
@@ -8,10 +10,14 @@ import contactData from '../content/contact.json';
 
 export type Lang = 'en' | 'it';
 
+// PDFs are cached for a day: a content hash in the link makes a new CV show up right after a deploy.
+const cvHash = createHash('sha256').update(readFileSync('public/cv.pdf')).digest('hex').slice(0, 8);
+
 function build(lang: Lang) {
   const ui = (uiData as any)[lang];
   return {
     ...ui,
+    cvFile: `${ui.cvFile}?v=${cvHash}`,
     about: (aboutData as any)[lang],
     experience: (experienceData as any)[lang],
     skills: (skillsData as any)[lang],

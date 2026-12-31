@@ -25,7 +25,7 @@
     "writing": { "label": "Personal Writing", "title": "On Medium", "intro": "Beyond professional work, I write about travel, self-discovery, and life abroad.", "readOn": "Read on Medium", "viewAll": "View all on Medium" }
   },
   "it": {
-    "cvFile": "cv_it.pdf",
+    "cvFile": "cv.pdf",
     "htmlLang": "it",
     "nav": {
       "about": "Chi sono",
